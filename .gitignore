@@ -22,3 +22,5 @@ dataset/processed_clean/
 *.log
 .DS_Store
 Thumbs.db
+
+dataset/*.zip
